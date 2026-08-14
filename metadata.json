@@ -1,0 +1,6 @@
+{
+  "name": "사라다플래닝 (Sarada Planning)",
+  "description": "30년 잡화 외길, 당신의 브랜드에 팔리는 철학을 입히는 잡화 디자인 디렉팅 및 생산 컨설팅 전문 에이전시",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
